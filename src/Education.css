@@ -1,0 +1,77 @@
+.education {
+  width: 100%;
+  padding: 80px 5%;
+  background: #0B1020;
+}
+
+.education-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.education-container h2 {
+  text-align: center;
+  color: white;
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.education-container h2 span {
+  color: #8B5CF6;
+}
+
+.education-description {
+  text-align: center;
+  color: #A1A1AA;
+  margin-bottom: 45px;
+}
+
+.education-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.education-card {
+  background: #111827;
+  border: 1px solid #273449;
+  border-radius: 12px;
+  padding: 30px;
+  transition: 0.3s;
+}
+
+.education-card:hover {
+  transform: translateY(-7px);
+  border-color: #8B5CF6;
+  box-shadow: 0 5px 20px rgba(139, 92, 246, 0.15);
+}
+
+.education-icon {
+  font-size: 35px;
+  margin-bottom: 15px;
+}
+
+.education-card h3 {
+  color: white;
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.education-card p {
+  color: #A1A1AA;
+  line-height: 1.6;
+}
+
+.education-info {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 25px;
+  color: #8B5CF6;
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  .education-grid {
+    grid-template-columns: 1fr;
+  }
+}

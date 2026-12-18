@@ -1,0 +1,102 @@
+.introduction {
+  min-height: calc(100vh - 80px);
+  display: flex;
+  align-items: center;
+  padding: 60px 8%;
+  background: #0B1020;
+}
+
+.introduction-content {
+  max-width: 850px;
+}
+
+.welcome-text {
+  color: #8B5CF6;
+  font-size: 14px;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.introduction-content h1 {
+  font-size: 48px;
+  color: white;
+  margin-bottom: 15px;
+}
+
+.introduction-content h1 span {
+  color: #8B5CF6;
+}
+
+.introduction-content h2 {
+  font-size: 27px;
+  color: #A1A1AA;
+  margin-bottom: 25px;
+}
+
+.introduction-description,
+.introduction-details {
+  color: #A1A1AA;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 15px;
+  max-width: 750px;
+}
+
+.tech-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 25px 0;
+}
+
+.tech-stack span {
+  padding: 9px 18px;
+  border: 1px solid #8B5CF6;
+  border-radius: 20px;
+  color: white;
+  font-size: 14px;
+}
+
+.introduction-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.introduction-buttons a {
+  padding: 12px 22px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.resume-btn {
+  background: linear-gradient(90deg, #8B5CF6, #3B82F6);
+  color: white;
+}
+
+.project-btn,
+.contact-btn {
+  border: 1px solid #8B5CF6;
+  color: white;
+}
+
+.introduction-buttons a:hover {
+  transform: translateY(-4px);
+}
+
+@media (max-width: 768px) {
+  .introduction {
+    padding: 50px 6%;
+  }
+
+  .introduction-content h1 {
+    font-size: 34px;
+  }
+
+  .introduction-content h2 {
+    font-size: 22px;
+  }
+}

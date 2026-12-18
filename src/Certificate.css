@@ -1,0 +1,51 @@
+.certifications {
+  width: 100%;
+  padding: 80px 5%;
+  background: #0B1020;
+}
+
+.certifications-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.certifications-container h2 {
+  text-align: center;
+  color: white;
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.certifications-container h2 span {
+  color: #8B5CF6;
+}
+
+.certifications-description {
+  text-align: center;
+  color: white;
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+
+/* Certificate Cards */
+.certifications-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+}
+
+.certificate-card {
+  padding: 30px;
+  background: #111827;
+  color: white;
+  border: 1px solid #273449;
+  border-radius: 12px;
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.certificate-card:hover {
+  transform: translateY(-7px);
+  border-color: #8B5CF6;
+  box-shadow: 0 8px 20px;
+}
