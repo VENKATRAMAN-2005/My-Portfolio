@@ -14,7 +14,7 @@ function Certificate() {
   title: "Marvel Showcase - Stackathon",
   provider: "SLA Institute",
   year: "2026",
-  file: "/certificates/marvel-showcase-certificate.webp"
+  file: "/MarvelShowcase.pdf"
 }
   ];
 
